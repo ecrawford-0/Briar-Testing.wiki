@@ -12,14 +12,16 @@ One features is that Briar can function using bluetooth, and can be used for cre
 
 - turned on airplane mode
 - made it so Briar would only connect via bluetooth
-- turned of Briar 
+- turned off connection via wifi
+- added contacts via bluetooth
+- successfully sent messages to each other 
+
 
 ## Wifi
 - turned on airplane mode
 - had 2 devices both connect to the same network/hotspot
 - turned off bluetooth connection
 - turned on wifi connection
-- successfully sent messages to each other 
 - neither of the machines needed to be actually connected to the internet 
 
 ## Offline installation
