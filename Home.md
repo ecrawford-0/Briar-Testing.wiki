@@ -4,5 +4,5 @@
 
 Briar uses direct, encrypted connections between users to prevent surveillance and censorship.
 
-- [Some testing I did](https://github.com/ecrawford-0/Briar-Testing/wiki/Testing)
-- [More testing from the briar wiki](https://code.briarproject.org/briar/briar/-/wikis/testing)
+- [Testing I performed](https://github.com/ecrawford-0/Briar-Testing/wiki/Testing)
+- [More testing on the briar wiki](https://code.briarproject.org/briar/briar/-/wikis/testing)
